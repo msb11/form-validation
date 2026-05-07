@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+    <form>
+
+        <i class="fas fa-paper-plane"></i>
+
+        <!-- NAME -->
+        <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" id="contact-name" onkeyup="validateName()">
+
+            <span class="field-icon" id="name-icon"></span>
+            <span class="feedback" id="name-error"></span>
+        </div>
+
+        <!-- PHONE -->
+        <div class="input-group">
+            <label>Phone No.</label>
+            <input type="tel" placeholder="123 456 7890" id="contact-number" onkeyup="validatePhone()">
+
+            <span class="field-icon" id="phone-icon"></span>
+            <span class="feedback" id="phone-error"></span>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="input-group">
+            <label>Email Id</label>
+            <input type="email" placeholder="Enter Email" id="contact-Email" onkeyup="validateEmail()">
+
+            <span class="field-icon" id="email-icon"></span>
+            <span class="feedback" id="email-error"></span>
+        </div>
+
+        <!-- MESSAGE -->
+        <div class="input-group">
+            <label>Your Message</label>
+            <textarea rows="5" placeholder="Enter your message" id="message" onkeyup="validateMessage()"></textarea>
+
+            <span class="field-icon" id="message-icon"></span>
+            <span class="feedback" id="message-error"></span>
+        </div>
+
+        <!-- SUBMIT -->
+        <button onclick="return validateForm()">Submit</button>
+
+        <span id="submit-error" class="feedback"></span>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

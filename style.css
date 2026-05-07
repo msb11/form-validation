@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Nunito', Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#7c6fd0;
+}
+
+/* ✅ CONTAINER (changed to glass instead of white) */
+.container{
+    width:420px;
+    padding:36px 30px 30px;
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+    border:1px solid rgba(255,255,255,0.2);
+
+    transition:0.3s;
+}
+
+.container:hover{
+    transform:translateY(-5px);
+}
+
+/* FORM ICON */
+form > i{
+    display:block;
+    text-align:left;
+    font-size:30px;
+    color:#fff; /* changed for dark bg */
+    margin-bottom:26px;
+}
+
+/* INPUT GROUP */
+.input-group{
+    margin-bottom:18px;
+    position:relative;
+}
+
+/* ✅ LABEL (white for dark UI) */
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+}
+
+/* ✅ INPUTS (soft white, not dull grey) */
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:14px 44px 14px 16px;
+    border:2px solid transparent;
+    border-radius:12px;
+    outline:none;
+    font-size:15px;
+
+    background:rgba(255,255,255,0.95);
+    color:#222;
+
+    transition:all 0.25s ease;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder{
+    color:#888;
+}
+
+.input-group textarea{
+    resize:none;
+}
+
+/* ERROR STATE */
+.input-group input.error,
+.input-group textarea.error{
+    border-color:#ef4444;
+    box-shadow:0 0 0 2px rgba(239,68,68,0.25);
+}
+
+/* ✅ SUCCESS (more visible on dark bg) */
+.input-group input.success,
+.input-group textarea.success{
+    border-color:#22c55e;
+    box-shadow:0 0 0 2px rgba(34,197,94,0.25);
+}
+
+/* ICON */
+.input-group .field-icon{
+    position:absolute;
+    right:14px;
+    top:42px;
+    font-size:18px;
+    pointer-events:none;
+}
+
+.input-group .field-icon.error-icon{
+    color:#ef4444;
+}
+
+.input-group .field-icon.success-icon{
+    color:#22c55e;
+}
+
+/* TEXTAREA ICON FIX */
+.input-group textarea ~ .field-icon{
+    top:50%;
+    transform:translateY(-50%);
+}
+
+/* FEEDBACK TEXT */
+.input-group span.feedback{
+    display:block;
+    margin-top:5px;
+    font-size:13px;
+    font-weight:600;
+    min-height:18px;
+}
+
+/* ✅ TEXT COLORS for dark bg */
+.input-group span.feedback.error-text{
+    color:#fecaca;
+}
+
+.input-group span.feedback.success-text{
+    color:#bbf7d0;
+}
+
+/* SUBMIT ERROR */
+#submit-error{
+    display:none;
+    margin-top:10px;
+    color:#ffb4b4;
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#6a5acd;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+    letter-spacing:0.5px;
+}
+
+button:hover{
+    background:#eee;
+}
+
+button:active{
+    transform:scale(0.98);
+}
